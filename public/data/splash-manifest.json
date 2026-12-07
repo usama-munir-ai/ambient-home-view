@@ -73338,6 +73338,38 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Church_bell_tower_and_minaret_at_dusk,_Midyat,_Turkey,_2024.jpg",
       "license": "CC BY 4.0",
       "caption": "Church bell tower and minaret at dusk, Midyat, Turkey,"
+    },
+    {
+      "id": "fog-over-lagoa-do-can-ri-fc100bd234",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Fog_over_Lagoa_do_Can%C3%A1rio_with_a_faint_forested_shore_-_2026-05-17_-_A6700958.jpg/3840px-Fog_over_Lagoa_do_Can%C3%A1rio_with_a_faint_forested_shore_-_2026-05-17_-_A6700958.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Norbert Nagel · Wikimedia Commons · CC BY-SA 4.0",
+      "palette": {
+        "dominant": "#a8b8a8",
+        "isLight": true,
+        "warmth": "neutral"
+      },
+      "quietSide": "right",
+      "quietRegion": "top-right",
+      "quietLum": 0.679,
+      "negSpace": 0.53,
+      "tags": [
+        "contemplative",
+        "fog",
+        "dawn",
+        "morning",
+        "cool",
+        "rain-steady",
+        "neutral",
+        "light"
+      ],
+      "frames": [
+        "quotes",
+        "cal"
+      ],
+      "provider": "wikimedia",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fog_over_Lagoa_do_Can%C3%A1rio_with_a_faint_forested_shore_-_2026-05-17_-_A6700958.jpg",
+      "license": "CC BY-SA 4.0",
+      "caption": "Fog over Lagoa do Canário with a faint forested shore"
     }
   ],
   "generatedAt": "2026-10-30T16:50:28.394Z"
