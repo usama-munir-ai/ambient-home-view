@@ -73370,6 +73370,91 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fog_over_Lagoa_do_Can%C3%A1rio_with_a_faint_forested_shore_-_2026-05-17_-_A6700958.jpg",
       "license": "CC BY-SA 4.0",
       "caption": "Fog over Lagoa do Canário with a faint forested shore"
+    },
+    {
+      "id": "vista-de-iquique-chile-2-ef397c0d7c",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Vista_de_Iquique%2C_Chile%2C_2016-02-11%2C_DD_20.JPG/3840px-Vista_de_Iquique%2C_Chile%2C_2016-02-11%2C_DD_20.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Diego Delso · Wikimedia Commons · CC BY-SA 4.0",
+      "palette": {
+        "dominant": "#b89868",
+        "isLight": false,
+        "warmth": "warm"
+      },
+      "quietSide": "right",
+      "quietRegion": "top-right",
+      "quietLum": 0.565,
+      "negSpace": 0.636,
+      "tags": [
+        "expansive",
+        "wild",
+        "morning",
+        "hopeful",
+        "warm"
+      ],
+      "frames": [
+        "quotes"
+      ],
+      "provider": "wikimedia",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vista_de_Iquique,_Chile,_2016-02-11,_DD_20.JPG",
+      "license": "CC BY-SA 4.0",
+      "caption": "Vista de Iquique, Chile,"
+    },
+    {
+      "id": "victoria-memorial-situat-d21184c22c",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Victoria_Memorial_situated_in_Kolkata.jpg/3840px-Victoria_Memorial_situated_in_Kolkata.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Subhrajyoti07 · Wikimedia Commons · CC BY-SA 4.0",
+      "palette": {
+        "dominant": "#78a8e8",
+        "isLight": true,
+        "warmth": "cool"
+      },
+      "quietSide": "right",
+      "quietRegion": "top-right",
+      "quietLum": 0.693,
+      "negSpace": 0.477,
+      "tags": [
+        "expansive",
+        "wild",
+        "morning",
+        "hopeful",
+        "cool",
+        "light"
+      ],
+      "frames": [
+        "quotes"
+      ],
+      "provider": "wikimedia",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Victoria_Memorial_situated_in_Kolkata.jpg",
+      "license": "CC BY-SA 4.0",
+      "caption": "Victoria Memorial situated in Kolkata"
+    },
+    {
+      "id": "panorama-of-vista-from-t-df4489cd79",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Panorama_of_VISTA_from_the_inside_%28vista-open-ins-pan%29.jpg/3840px-Panorama_of_VISTA_from_the_inside_%28vista-open-ins-pan%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "ESO · Wikimedia Commons · CC BY 4.0",
+      "palette": {
+        "dominant": "#f8f8f8",
+        "isLight": false,
+        "warmth": "neutral"
+      },
+      "quietSide": "left",
+      "quietRegion": "top-left",
+      "quietLum": 0.43,
+      "negSpace": 0,
+      "tags": [
+        "expansive",
+        "wild",
+        "morning",
+        "hopeful",
+        "neutral"
+      ],
+      "frames": [
+        "quotes"
+      ],
+      "provider": "wikimedia",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Panorama_of_VISTA_from_the_inside_(vista-open-ins-pan).jpg",
+      "license": "CC BY 4.0",
+      "caption": "Panorama of VISTA from the inside (vista"
     }
   ],
   "generatedAt": "2026-10-30T16:50:28.394Z"
