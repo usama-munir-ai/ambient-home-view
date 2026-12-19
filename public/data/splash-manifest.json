@@ -73455,6 +73455,92 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Panorama_of_VISTA_from_the_inside_(vista-open-ins-pan).jpg",
       "license": "CC BY 4.0",
       "caption": "Panorama of VISTA from the inside (vista"
+    },
+    {
+      "id": "trier-08-12-2023-actm-10-be07c874db",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Trier%2C_08-12-2023_%28actm.%29_10.jpg/3840px-Trier%2C_08-12-2023_%28actm.%29_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Agnes Monkelbaan · Wikimedia Commons · CC BY-SA 4.0",
+      "palette": {
+        "dominant": "#c8b8a8",
+        "isLight": true,
+        "warmth": "warm"
+      },
+      "quietSide": "left",
+      "quietRegion": "top-left",
+      "quietLum": 0.712,
+      "negSpace": 0.246,
+      "tags": [
+        "expansive",
+        "wild",
+        "morning",
+        "hopeful",
+        "warm",
+        "light"
+      ],
+      "frames": [
+        "quotes"
+      ],
+      "provider": "wikimedia",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Trier,_08-12-2023_(actm.)_10.jpg",
+      "license": "CC BY-SA 4.0",
+      "caption": "Trier, 08"
+    },
+    {
+      "id": "trier-08-12-2023-actm-01-0e684a12ca",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Trier%2C_08-12-2023_%28actm.%29_01.jpg/3840px-Trier%2C_08-12-2023_%28actm.%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Agnes Monkelbaan · Wikimedia Commons · CC BY-SA 4.0",
+      "palette": {
+        "dominant": "#b8b8b8",
+        "isLight": true,
+        "warmth": "neutral"
+      },
+      "quietSide": "right",
+      "quietRegion": "top-right",
+      "quietLum": 0.745,
+      "negSpace": 0.353,
+      "tags": [
+        "expansive",
+        "wild",
+        "morning",
+        "hopeful",
+        "neutral",
+        "light"
+      ],
+      "frames": [
+        "quotes"
+      ],
+      "provider": "wikimedia",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Trier,_08-12-2023_(actm.)_01.jpg",
+      "license": "CC BY-SA 4.0",
+      "caption": "Trier, 08"
+    },
+    {
+      "id": "panorama-of-vista-and-vi-475494ac64",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Panorama_of_VISTA_and_view_%28vista-out-pan-ext%29.jpg/3840px-Panorama_of_VISTA_and_view_%28vista-out-pan-ext%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "ESO · Wikimedia Commons · CC BY 4.0",
+      "palette": {
+        "dominant": "#080808",
+        "isLight": false,
+        "warmth": "neutral"
+      },
+      "quietSide": "right",
+      "quietRegion": "top-right",
+      "quietLum": 0.237,
+      "negSpace": 0.516,
+      "tags": [
+        "expansive",
+        "wild",
+        "morning",
+        "hopeful",
+        "neutral"
+      ],
+      "frames": [
+        "quotes"
+      ],
+      "provider": "wikimedia",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Panorama_of_VISTA_and_view_(vista-out-pan-ext).jpg",
+      "license": "CC BY 4.0",
+      "caption": "Panorama of VISTA and view (vista"
     }
   ],
   "generatedAt": "2026-10-30T16:50:28.394Z"
