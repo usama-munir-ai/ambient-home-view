@@ -73541,6 +73541,38 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Panorama_of_VISTA_and_view_(vista-out-pan-ext).jpg",
       "license": "CC BY 4.0",
       "caption": "Panorama of VISTA and view (vista"
+    },
+    {
+      "id": "baitul-mokarram-mosque-1-20ff60b934",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/7/71/Baitul_Mokarram_Mosque_1064_23.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "Frameofashik · Wikimedia Commons · CC BY-SA 4.0",
+      "palette": {
+        "dominant": "#181818",
+        "isLight": false,
+        "warmth": "neutral"
+      },
+      "quietSide": "left",
+      "quietRegion": "top-left",
+      "quietLum": 0.379,
+      "negSpace": 0,
+      "tags": [
+        "sacred",
+        "reverent",
+        "mosque",
+        "contemplative",
+        "morning",
+        "interior",
+        "neutral"
+      ],
+      "frames": [
+        "prayer",
+        "quran",
+        "quotes"
+      ],
+      "provider": "wikimedia",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baitul_Mokarram_Mosque_1064_23.jpg",
+      "license": "CC BY-SA 4.0",
+      "caption": "Baitul Mokarram Mosque 23"
     }
   ],
   "generatedAt": "2026-10-30T16:50:28.394Z"
