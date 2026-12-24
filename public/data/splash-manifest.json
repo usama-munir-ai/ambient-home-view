@@ -73573,6 +73573,151 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baitul_Mokarram_Mosque_1064_23.jpg",
       "license": "CC BY-SA 4.0",
       "caption": "Baitul Mokarram Mosque 23"
+    },
+    {
+      "id": "dust-bowl-texas-panhandl-302c81c953",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Dust_bowl%2C_Texas_Panhandle%2C_TX_fsa.8b27276_edit.jpg/3840px-Dust_bowl%2C_Texas_Panhandle%2C_TX_fsa.8b27276_edit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Arthur Rothstein · Wikimedia Commons · Public domain",
+      "palette": {
+        "dominant": "#484848",
+        "isLight": false,
+        "warmth": "neutral"
+      },
+      "quietSide": "left",
+      "quietRegion": "top-left",
+      "quietLum": 0.296,
+      "negSpace": 0.587,
+      "tags": [
+        "resilient",
+        "expansive",
+        "wild",
+        "dramatic",
+        "dusk",
+        "neutral"
+      ],
+      "frames": [
+        "quotes"
+      ],
+      "provider": "wikimedia",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dust_bowl,_Texas_Panhandle,_TX_fsa.8b27276_edit.jpg",
+      "license": "Public domain",
+      "caption": "Dust bowl, Texas Panhandle, TX fsa.8b27276"
+    },
+    {
+      "id": "dust-storm-in-black-rock-0321b2ca4b",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/0/08/Dust_storm_in_Black_Rocks_Desert_nn.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "Brocken Inaglory · Wikimedia Commons · CC BY-SA 3.0",
+      "palette": {
+        "dominant": "#282828",
+        "isLight": false,
+        "warmth": "neutral"
+      },
+      "quietSide": "right",
+      "quietRegion": "top-right",
+      "quietLum": 0.703,
+      "negSpace": 0.617,
+      "tags": [
+        "resilient",
+        "expansive",
+        "wild",
+        "dramatic",
+        "dusk",
+        "neutral"
+      ],
+      "frames": [
+        "quotes"
+      ],
+      "provider": "wikimedia",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dust_storm_in_Black_Rocks_Desert_nn.jpg",
+      "license": "CC BY-SA 3.0",
+      "caption": "Dust storm in Black Rocks Desert nn"
+    },
+    {
+      "id": "landscape-with-stormy-cl-9c5e12f1bd",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Landscape_with_stormy_clouds_and_a_pirogue_on_the_Mekong_at_golden_hour_in_Si_Phan_Don.jpg/3840px-Landscape_with_stormy_clouds_and_a_pirogue_on_the_Mekong_at_golden_hour_in_Si_Phan_Don.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Basile Morin · Wikimedia Commons · CC BY-SA 4.0",
+      "palette": {
+        "dominant": "#b8b8b8",
+        "isLight": false,
+        "warmth": "neutral"
+      },
+      "quietSide": "left",
+      "quietRegion": "top-left",
+      "quietLum": 0.59,
+      "negSpace": 0.473,
+      "tags": [
+        "resilient",
+        "expansive",
+        "wild",
+        "dramatic",
+        "dusk",
+        "neutral"
+      ],
+      "frames": [
+        "quotes"
+      ],
+      "provider": "wikimedia",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Landscape_with_stormy_clouds_and_a_pirogue_on_the_Mekong_at_golden_hour_in_Si_Phan_Don.jpg",
+      "license": "CC BY-SA 4.0",
+      "caption": "Landscape with stormy clouds and a pirogue on the Mekong at"
+    },
+    {
+      "id": "large-cloud-over-mexican-2bdbca25c5",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Large_cloud_over_Mexican_landscape.jpg/3840px-Large_cloud_over_Mexican_landscape.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Tomascastelazo · Wikimedia Commons · CC BY-SA 4.0",
+      "palette": {
+        "dominant": "#5888b8",
+        "isLight": false,
+        "warmth": "cool"
+      },
+      "quietSide": "left",
+      "quietRegion": "top-left",
+      "quietLum": 0.728,
+      "negSpace": 0.128,
+      "tags": [
+        "resilient",
+        "expansive",
+        "wild",
+        "dramatic",
+        "dusk",
+        "cool"
+      ],
+      "frames": [
+        "quotes"
+      ],
+      "provider": "wikimedia",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Large_cloud_over_Mexican_landscape.jpg",
+      "license": "CC BY-SA 4.0",
+      "caption": "Large cloud over Mexican landscape"
+    },
+    {
+      "id": "shb-red-dust-fe00d470a4",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/SHB-Red-Dust.jpg/3840px-SHB-Red-Dust.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "John Byrne · Wikimedia Commons · CC BY-SA 4.0",
+      "palette": {
+        "dominant": "#d85808",
+        "isLight": false,
+        "warmth": "warm"
+      },
+      "quietSide": "right",
+      "quietRegion": "top-right",
+      "quietLum": 0.58,
+      "negSpace": 0.816,
+      "tags": [
+        "resilient",
+        "expansive",
+        "wild",
+        "dramatic",
+        "dusk",
+        "warm"
+      ],
+      "frames": [
+        "quotes"
+      ],
+      "provider": "wikimedia",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:SHB-Red-Dust.jpg",
+      "license": "CC BY-SA 4.0",
+      "caption": "Dust"
     }
   ],
   "generatedAt": "2026-10-30T16:50:28.394Z"
