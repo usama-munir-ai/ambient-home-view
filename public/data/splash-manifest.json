@@ -73718,6 +73718,128 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:SHB-Red-Dust.jpg",
       "license": "CC BY-SA 4.0",
       "caption": "Dust"
+    },
+    {
+      "id": "parmamelor-amo-tmo-20092-aa4930eb5d",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/ParmaMelor_AMO_TMO_2009279_lrg.jpg/3840px-ParmaMelor_AMO_TMO_2009279_lrg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "NASA image courtesy the MODIS Rapid Response Team at NASA GSFC. Caption by Holli · Wikimedia Commons · Public domain",
+      "palette": {
+        "dominant": "#c8c8c8",
+        "isLight": true,
+        "warmth": "neutral"
+      },
+      "quietSide": "right",
+      "quietRegion": "top-right",
+      "quietLum": 0.776,
+      "negSpace": 0,
+      "tags": [
+        "resilient",
+        "expansive",
+        "wild",
+        "dramatic",
+        "dusk",
+        "neutral",
+        "light"
+      ],
+      "frames": [
+        "quotes"
+      ],
+      "provider": "wikimedia",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:ParmaMelor_AMO_TMO_2009279_lrg.jpg",
+      "license": "Public domain",
+      "caption": "ParmaMelor AMO TMO 2009279 lrg"
+    },
+    {
+      "id": "put-van-nederhorst-in-de-e279424587",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Put_van_Nederhorst_in_de_mist._01-04-2026._%28d.j.b%29_17.jpg/3840px-Put_van_Nederhorst_in_de_mist._01-04-2026._%28d.j.b%29_17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Dominicus Johannes Bergsma. · Wikimedia Commons · CC BY-SA 4.0",
+      "palette": {
+        "dominant": "#e8e8e8",
+        "isLight": true,
+        "warmth": "neutral"
+      },
+      "quietSide": "left",
+      "quietRegion": "top-left",
+      "quietLum": 0.941,
+      "negSpace": 0.776,
+      "tags": [
+        "contemplative",
+        "fog",
+        "dawn",
+        "morning",
+        "cool",
+        "rain-steady",
+        "neutral",
+        "light"
+      ],
+      "frames": [
+        "quotes",
+        "cal"
+      ],
+      "provider": "wikimedia",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Put_van_Nederhorst_in_de_mist._01-04-2026._(d.j.b)_17.jpg",
+      "license": "CC BY-SA 4.0",
+      "caption": "Put van Nederhorst in de mist. 01"
+    },
+    {
+      "id": "staring-down-hurricane-f-df2d77a69b",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Staring_Down_Hurricane_Florence.jpg/3840px-Staring_Down_Hurricane_Florence.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Alexander Gerst · Wikimedia Commons · Public domain",
+      "palette": {
+        "dominant": "#c8c8c8",
+        "isLight": true,
+        "warmth": "neutral"
+      },
+      "quietSide": "left",
+      "quietRegion": "top-left",
+      "quietLum": 0.784,
+      "negSpace": 0.442,
+      "tags": [
+        "resilient",
+        "expansive",
+        "wild",
+        "dramatic",
+        "dusk",
+        "neutral",
+        "light"
+      ],
+      "frames": [
+        "quotes"
+      ],
+      "provider": "wikimedia",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Staring_Down_Hurricane_Florence.jpg",
+      "license": "Public domain",
+      "caption": "Staring Down Hurricane Florence"
+    },
+    {
+      "id": "submerged-tree-under-a-d-30248f11f8",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Submerged_tree_under_a_dark_and_cloudy_sky_in_Si_Phan_Don.jpg/3840px-Submerged_tree_under_a_dark_and_cloudy_sky_in_Si_Phan_Don.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Basile Morin · Wikimedia Commons · CC BY-SA 4.0",
+      "palette": {
+        "dominant": "#687888",
+        "isLight": true,
+        "warmth": "cool"
+      },
+      "quietSide": "left",
+      "quietRegion": "top-left",
+      "quietLum": 0.591,
+      "negSpace": 0.554,
+      "tags": [
+        "resilient",
+        "expansive",
+        "wild",
+        "dramatic",
+        "dusk",
+        "cool",
+        "light"
+      ],
+      "frames": [
+        "quotes"
+      ],
+      "provider": "wikimedia",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Submerged_tree_under_a_dark_and_cloudy_sky_in_Si_Phan_Don.jpg",
+      "license": "CC BY-SA 4.0",
+      "caption": "Submerged tree under a dark and cloudy sky in Si Phan Don"
     }
   ],
   "generatedAt": "2026-10-30T16:50:28.394Z"
