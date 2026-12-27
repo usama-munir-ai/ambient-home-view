@@ -73840,6 +73840,154 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Submerged_tree_under_a_dark_and_cloudy_sky_in_Si_Phan_Don.jpg",
       "license": "CC BY-SA 4.0",
       "caption": "Submerged tree under a dark and cloudy sky in Si Phan Don"
+    },
+    {
+      "id": "anvil-shaped-cumulus-pan-bc211423ac",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Anvil_shaped_cumulus_panorama_edit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "fir0002 flagstaffotos [at] gmail.com Canon 20D + Canon 17-40mm f/4 L · Wikimedia Commons · GFDL 1.2",
+      "palette": {
+        "dominant": "#183878",
+        "isLight": false,
+        "warmth": "cool"
+      },
+      "quietSide": "left",
+      "quietRegion": "top-left",
+      "quietLum": 0.566,
+      "negSpace": 0.326,
+      "tags": [
+        "resilient",
+        "expansive",
+        "wild",
+        "dramatic",
+        "dusk",
+        "cool"
+      ],
+      "frames": [
+        "quotes"
+      ],
+      "provider": "wikimedia",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anvil_shaped_cumulus_panorama_edit.jpg",
+      "license": "GFDL 1.2",
+      "caption": "Anvil shaped cumulus panorama"
+    },
+    {
+      "id": "bank-auf-dem-marchkopf-68e23fb53c",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Bank_auf_dem_Marchkopf.jpg/3840px-Bank_auf_dem_Marchkopf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Jörg Braukmann · Wikimedia Commons · CC BY-SA 4.0",
+      "palette": {
+        "dominant": "#5888b8",
+        "isLight": true,
+        "warmth": "cool"
+      },
+      "quietSide": "left",
+      "quietRegion": "top-left",
+      "quietLum": 0.632,
+      "negSpace": 0.512,
+      "tags": [
+        "contemplative",
+        "fog",
+        "dawn",
+        "morning",
+        "cool",
+        "rain-steady",
+        "light"
+      ],
+      "frames": [
+        "quotes",
+        "cal"
+      ],
+      "provider": "wikimedia",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bank_auf_dem_Marchkopf.jpg",
+      "license": "CC BY-SA 4.0",
+      "caption": "Bank auf dem Marchkopf"
+    },
+    {
+      "id": "asbestnaya-mount-adygea-90be8e6295",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Asbestnaya_Mount%2C_Adygea%2C_%D0%93%D0%BE%D1%80%D0%B0_%D0%90%D1%81%D0%B1%D0%B5%D1%81%D1%82%D0%BD%D0%B0%D1%8F%2C_%D0%B2%D0%B8%D0%B4%D1%8B_%D1%81_%D0%B2%D0%B5%D1%80%D1%88%D0%B8%D0%BD%D1%8B%2C_%D0%90%D0%B4%D1%8B%D0%B3%D0%B5%D1%8F%2C_%D0%97%D0%B0%D0%BF%D0%B0%D0%B4%D0%BD%D1%8B%D0%B9_%D0%9A%D0%B0%D0%B2%D0%BA%D0%B0%D0%B7.jpg/3840px-Asbestnaya_Mount%2C_Adygea%2C_%D0%93%D0%BE%D1%80%D0%B0_%D0%90%D1%81%D0%B1%D0%B5%D1%81%D1%82%D0%BD%D0%B0%D1%8F%2C_%D0%B2%D0%B8%D0%B4%D1%8B_%D1%81_%D0%B2%D0%B5%D1%80%D1%88%D0%B8%D0%BD%D1%8B%2C_%D0%90%D0%B4%D1%8B%D0%B3%D0%B5%D1%8F%2C_%D0%97%D0%B0%D0%BF%D0%B0%D0%B4%D0%BD%D1%8B%D0%B9_%D0%9A%D0%B0%D0%B2%D0%BA%D0%B0%D0%B7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Vyacheslav Argenberg · Wikimedia Commons · CC BY 4.0",
+      "palette": {
+        "dominant": "#c8a878",
+        "isLight": true,
+        "warmth": "warm"
+      },
+      "quietSide": "right",
+      "quietRegion": "top-right",
+      "quietLum": 0.529,
+      "negSpace": 0.357,
+      "tags": [
+        "resilient",
+        "expansive",
+        "wild",
+        "dramatic",
+        "dusk",
+        "warm",
+        "light"
+      ],
+      "frames": [
+        "quotes"
+      ],
+      "provider": "wikimedia",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Asbestnaya_Mount,_Adygea,_%D0%93%D0%BE%D1%80%D0%B0_%D0%90%D1%81%D0%B1%D0%B5%D1%81%D1%82%D0%BD%D0%B0%D1%8F,_%D0%B2%D0%B8%D0%B4%D1%8B_%D1%81_%D0%B2%D0%B5%D1%80%D1%88%D0%B8%D0%BD%D1%8B,_%D0%90%D0%B4%D1%8B%D0%B3%D0%B5%D1%8F,_%D0%97%D0%B0%D0%BF%D0%B0%D0%B4%D0%BD%D1%8B%D0%B9_%D0%9A%D0%B0%D0%B2%D0%BA%D0%B0%D0%B7.jpg",
+      "license": "CC BY 4.0",
+      "caption": "Asbestnaya Mount, Adygea, Гора Асбестная, виды с вершины,"
+    },
+    {
+      "id": "cumulonimbus-sunset-pano-44c837c4be",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Cumulonimbus_sunset_panorama%2C_Albury_NSW_Australia.jpg/3840px-Cumulonimbus_sunset_panorama%2C_Albury_NSW_Australia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Thennicke · Wikimedia Commons · CC BY-SA 4.0",
+      "palette": {
+        "dominant": "#485878",
+        "isLight": false,
+        "warmth": "cool"
+      },
+      "quietSide": "left",
+      "quietRegion": "top-left",
+      "quietLum": 0.554,
+      "negSpace": 0.489,
+      "tags": [
+        "resilient",
+        "expansive",
+        "wild",
+        "dramatic",
+        "dusk",
+        "cool"
+      ],
+      "frames": [
+        "quotes"
+      ],
+      "provider": "wikimedia",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cumulonimbus_sunset_panorama,_Albury_NSW_Australia.jpg",
+      "license": "CC BY-SA 4.0",
+      "caption": "Cumulonimbus sunset panorama, Albury NSW Australia"
+    },
+    {
+      "id": "cloud-cumulonimbus-at-ba-12d5bc27f5",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Cloud_cumulonimbus_at_baltic_sea%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "Arnold Paul · Wikimedia Commons · CC BY-SA 2.5",
+      "palette": {
+        "dominant": "#c8c8d8",
+        "isLight": false,
+        "warmth": "neutral"
+      },
+      "quietSide": "left",
+      "quietRegion": "top-left",
+      "quietLum": 0.522,
+      "negSpace": 0.6,
+      "tags": [
+        "resilient",
+        "expansive",
+        "wild",
+        "dramatic",
+        "dusk",
+        "neutral"
+      ],
+      "frames": [
+        "quotes"
+      ],
+      "provider": "wikimedia",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cloud_cumulonimbus_at_baltic_sea(1).jpg",
+      "license": "CC BY-SA 2.5",
+      "caption": "Cloud cumulonimbus at baltic sea(1)"
     }
   ],
   "generatedAt": "2026-10-30T16:50:28.394Z"
