@@ -73988,6 +73988,123 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cloud_cumulonimbus_at_baltic_sea(1).jpg",
       "license": "CC BY-SA 2.5",
       "caption": "Cloud cumulonimbus at baltic sea(1)"
+    },
+    {
+      "id": "gigantic-jet-noirlab-2d04cf4fcf",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Gigantic_jet_NOIRLab.jpg/3840px-Gigantic_jet_NOIRLab.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "International Gemini Observatory/NOIRLab/NSF/AURA/A. Smith · Wikimedia Commons · CC BY 4.0",
+      "palette": {
+        "dominant": "#383838",
+        "isLight": false,
+        "warmth": "neutral"
+      },
+      "quietSide": "left",
+      "quietRegion": "top-left",
+      "quietLum": 0.246,
+      "negSpace": 0.771,
+      "tags": [
+        "resilient",
+        "expansive",
+        "wild",
+        "dramatic",
+        "dusk",
+        "neutral"
+      ],
+      "frames": [
+        "quotes"
+      ],
+      "provider": "wikimedia",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gigantic_jet_NOIRLab.jpg",
+      "license": "CC BY 4.0",
+      "caption": "Gigantic jet NOIRLab"
+    },
+    {
+      "id": "f-22-raptor-flying-at-tw-faf8d69194",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/F-22_Raptor_flying_at_twilight_190728-F-VA182-1014.jpg/3840px-F-22_Raptor_flying_at_twilight_190728-F-VA182-1014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "2nd Lt. Samuel Eckholm · Wikimedia Commons · Public domain",
+      "palette": {
+        "dominant": "#e8b878",
+        "isLight": true,
+        "warmth": "warm"
+      },
+      "quietSide": "left",
+      "quietRegion": "top-left",
+      "quietLum": 0.77,
+      "negSpace": 0.529,
+      "tags": [
+        "resilient",
+        "expansive",
+        "wild",
+        "dramatic",
+        "dusk",
+        "warm",
+        "light"
+      ],
+      "frames": [
+        "quotes"
+      ],
+      "provider": "wikimedia",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:F-22_Raptor_flying_at_twilight_190728-F-VA182-1014.jpg",
+      "license": "Public domain",
+      "caption": "22 Raptor flying at twilight 190728"
+    },
+    {
+      "id": "evolution-of-a-tornado-8119a61abd",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/8/86/Evolution_of_a_Tornado.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "JasonWeingart · Wikimedia Commons · CC BY-SA 4.0",
+      "palette": {
+        "dominant": "#282828",
+        "isLight": false,
+        "warmth": "neutral"
+      },
+      "quietSide": "right",
+      "quietRegion": "top-right",
+      "quietLum": 0.333,
+      "negSpace": 0.741,
+      "tags": [
+        "resilient",
+        "expansive",
+        "wild",
+        "dramatic",
+        "dusk",
+        "neutral"
+      ],
+      "frames": [
+        "quotes"
+      ],
+      "provider": "wikimedia",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Evolution_of_a_Tornado.jpg",
+      "license": "CC BY-SA 4.0",
+      "caption": "Evolution of a Tornado"
+    },
+    {
+      "id": "dramatic-views-of-hurric-4a2d4e8cdb",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Dramatic_Views_of_Hurricane_Florence_from_the_International_Space_Station_From_9_12_%2842828603210%29_%28cropped%29.jpg/3840px-Dramatic_Views_of_Hurricane_Florence_from_the_International_Space_Station_From_9_12_%2842828603210%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "NASA/Goddard Space Flight Center · Wikimedia Commons · CC BY 2.0",
+      "palette": {
+        "dominant": "#080808",
+        "isLight": false,
+        "warmth": "neutral"
+      },
+      "quietSide": "right",
+      "quietRegion": "top-right",
+      "quietLum": 0.644,
+      "negSpace": 0.214,
+      "tags": [
+        "resilient",
+        "expansive",
+        "wild",
+        "dramatic",
+        "dusk",
+        "neutral"
+      ],
+      "frames": [
+        "quotes"
+      ],
+      "provider": "wikimedia",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dramatic_Views_of_Hurricane_Florence_from_the_International_Space_Station_From_9_12_(42828603210)_(cropped).jpg",
+      "license": "CC BY 2.0",
+      "caption": "Dramatic Views of Hurricane Florence from the International"
     }
   ],
   "generatedAt": "2026-10-30T16:50:28.394Z"
