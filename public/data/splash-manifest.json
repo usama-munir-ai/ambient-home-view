@@ -74105,6 +74105,151 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dramatic_Views_of_Hurricane_Florence_from_the_International_Space_Station_From_9_12_(42828603210)_(cropped).jpg",
       "license": "CC BY 2.0",
       "caption": "Dramatic Views of Hurricane Florence from the International"
+    },
+    {
+      "id": "hurricane-isabel-from-is-e0f9fbb738",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/0/04/Hurricane_Isabel_from_ISS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "Image courtesy of Mike Trenchard, Earth Sciences &amp; Image Analysis Laboratory · Wikimedia Commons · Public domain",
+      "palette": {
+        "dominant": "#98a8b8",
+        "isLight": false,
+        "warmth": "cool"
+      },
+      "quietSide": "right",
+      "quietRegion": "top-right",
+      "quietLum": 0.627,
+      "negSpace": 0.348,
+      "tags": [
+        "resilient",
+        "expansive",
+        "wild",
+        "dramatic",
+        "dusk",
+        "cool"
+      ],
+      "frames": [
+        "quotes"
+      ],
+      "provider": "wikimedia",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hurricane_Isabel_from_ISS.jpg",
+      "license": "Public domain",
+      "caption": "Hurricane Isabel from ISS"
+    },
+    {
+      "id": "iss-20-thunderstorms-on--5078c07745",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/ISS-20_Thunderstorms_on_the_Brazilian_Horizon.jpg/3840px-ISS-20_Thunderstorms_on_the_Brazilian_Horizon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "NASA Expedition 20 crew · Wikimedia Commons · Public domain",
+      "palette": {
+        "dominant": "#080808",
+        "isLight": false,
+        "warmth": "neutral"
+      },
+      "quietSide": "left",
+      "quietRegion": "top-left",
+      "quietLum": 0.368,
+      "negSpace": 0.149,
+      "tags": [
+        "resilient",
+        "expansive",
+        "wild",
+        "dramatic",
+        "dusk",
+        "neutral"
+      ],
+      "frames": [
+        "quotes"
+      ],
+      "provider": "wikimedia",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:ISS-20_Thunderstorms_on_the_Brazilian_Horizon.jpg",
+      "license": "Public domain",
+      "caption": "ISS"
+    },
+    {
+      "id": "green-and-luminous-paddy-5ba4e1c2ed",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Green_and_luminous_paddy_fields_under_dark_clouds%2C_in_Don_Det.jpg/3840px-Green_and_luminous_paddy_fields_under_dark_clouds%2C_in_Don_Det.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Basile Morin · Wikimedia Commons · CC BY-SA 4.0",
+      "palette": {
+        "dominant": "#b8b8c8",
+        "isLight": false,
+        "warmth": "neutral"
+      },
+      "quietSide": "left",
+      "quietRegion": "top-left",
+      "quietLum": 0.595,
+      "negSpace": 0.457,
+      "tags": [
+        "resilient",
+        "expansive",
+        "wild",
+        "dramatic",
+        "dusk",
+        "neutral"
+      ],
+      "frames": [
+        "quotes"
+      ],
+      "provider": "wikimedia",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Green_and_luminous_paddy_fields_under_dark_clouds,_in_Don_Det.jpg",
+      "license": "CC BY-SA 4.0",
+      "caption": "Green and luminous paddy fields under dark clouds, in Don Det"
+    },
+    {
+      "id": "grey-clouds-over-the-lum-563ebf7051",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Grey_clouds_over_the_luminous_paddy_fields_in_Don_Det.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "Basile Morin · Wikimedia Commons · CC BY-SA 4.0",
+      "palette": {
+        "dominant": "#888888",
+        "isLight": false,
+        "warmth": "neutral"
+      },
+      "quietSide": "right",
+      "quietRegion": "top-right",
+      "quietLum": 0.407,
+      "negSpace": 0.378,
+      "tags": [
+        "resilient",
+        "expansive",
+        "wild",
+        "dramatic",
+        "dusk",
+        "neutral"
+      ],
+      "frames": [
+        "quotes"
+      ],
+      "provider": "wikimedia",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grey_clouds_over_the_luminous_paddy_fields_in_Don_Det.jpg",
+      "license": "CC BY-SA 4.0",
+      "caption": "Grey clouds over the luminous paddy fields in Don Det"
+    },
+    {
+      "id": "hurricane-isabel-eye-fro-3eae83d6b4",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Hurricane_Isabel_eye_from_ISS_%28edit_1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "NASA astronaut Ed Lu · Wikimedia Commons · Public domain",
+      "palette": {
+        "dominant": "#a8a8b8",
+        "isLight": false,
+        "warmth": "neutral"
+      },
+      "quietSide": "right",
+      "quietRegion": "top-right",
+      "quietLum": 0.464,
+      "negSpace": 0.455,
+      "tags": [
+        "resilient",
+        "expansive",
+        "wild",
+        "dramatic",
+        "dusk",
+        "neutral"
+      ],
+      "frames": [
+        "quotes"
+      ],
+      "provider": "wikimedia",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hurricane_Isabel_eye_from_ISS_(edit_1).jpg",
+      "license": "Public domain",
+      "caption": "Hurricane Isabel eye from ISS ( 1)"
     }
   ],
   "generatedAt": "2026-10-30T16:50:28.394Z"
